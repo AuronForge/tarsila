@@ -1,0 +1,26 @@
+{
+  "name": "tarsila-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tarsila by AuronForge — Conversational AI prototyping studio powered by figcraft-cli",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "build:web": "npm run build --workspace=@tarsila/web",
+    "dev:api": "node apps/api-gateway/dist/server.js",
+    "dev:web": "npm run dev --workspace=@tarsila/web",
+    "test": "node --test packages/*/dist/**/*.test.js apps/api-gateway/dist/**/*.test.js",
+    "changelog": "node scripts/generate-changelog.mjs",
+    "tarsila": "node packages/cli/dist/bin.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@tarsila/api-gateway",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node ./dist/server.js"
+  },
+  "dependencies": {
+    "@tarsila/shared-schema": "*",
+    "@tarsila/core": "*"
+  }
+}

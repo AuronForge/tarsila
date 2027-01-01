@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.tarsila/
+.tarsila-hub/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.local
+.DS_Store
+Thumbs.db

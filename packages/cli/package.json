@@ -1,0 +1,17 @@
+{
+  "name": "@tarsila/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "tarsila": "./dist/bin.js"
+  },
+  "main": "./dist/bin.js",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@tarsila/shared-schema": "*",
+    "@tarsila/figcraft-adapter": "*",
+    "@tarsila/core": "*"
+  }
+}

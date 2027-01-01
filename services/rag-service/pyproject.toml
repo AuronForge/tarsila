@@ -1,0 +1,6 @@
+[project]
+name = "tarsila-rag-service"
+version = "0.1.0"
+description = "Tarsila by AuronForge — Python Design System & UX/WCAG RAG Service"
+requires-python = ">=3.11"
+dependencies = []

@@ -1,0 +1,118 @@
+/* ==========================================================================
+   TARSILA by AuronForge — Design Tokens (CSS Custom Properties)
+   Mark: Atelier Nib (Vector Pen + Creative Gold Core)
+   Compatible with AuronForge institutional palette (:root base tokens)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. AuronForge Parent DNA (Base Palette — 100% compatible)
+     ------------------------------------------------------------------------ */
+  --ink: #101419;
+  --paper: #f5f6f8;
+  --gold: #ffc400;
+  --gold-hover: #ffda59;
+  --action: #006b95;
+  --action-hover: #075675;
+  --muted: #4b586a;
+  --border: #d8dee6;
+
+  /* ------------------------------------------------------------------------
+     2. Tarsila Core Brand Palette (AuronForge Cyan -> Petrol Scale)
+     ------------------------------------------------------------------------ */
+  --tarsila-cyan-50: #eaf8ff;
+  --tarsila-cyan-200: #a9e4ff;
+  --tarsila-cyan-300: #71d1f6;
+  --tarsila-cyan-500: #00a6e2;
+  --tarsila-cyan-700: #006b95;
+  --tarsila-cyan-800: #075675;
+  --tarsila-petrol-800: #0f4c68;
+  --tarsila-petrol-900: #0b3a50;
+  --tarsila-petrol-950: #082a3a;
+
+  /* Neutral Slate / Graphite Scale */
+  --tarsila-neutral-0: #ffffff;
+  --tarsila-neutral-50: #f5f6f8;
+  --tarsila-neutral-100: #ebeef3;
+  --tarsila-neutral-200: #d8dee6;
+  --tarsila-neutral-400: #8b98a8;
+  --tarsila-neutral-500: #647286;
+  --tarsila-neutral-600: #4b586a;
+  --tarsila-neutral-700: #344152;
+  --tarsila-neutral-800: #202c3b;
+  --tarsila-neutral-900: #171e26;
+  --tarsila-neutral-950: #101419;
+
+  /* ------------------------------------------------------------------------
+     3. Semantic Prototyping, Stage & Critique States
+     ------------------------------------------------------------------------ */
+  /* Design Critique / WCAG Pass */
+  --tarsila-pass: #10b981;
+  --tarsila-pass-soft: rgba(16, 185, 129, 0.14);
+  /* Suggestion / Refinement Warning */
+  --tarsila-warn: #f59e0b;
+  --tarsila-warn-soft: rgba(245, 158, 11, 0.14);
+  /* Accessibility / Contrast Failure */
+  --tarsila-fail: #ef4444;
+  --tarsila-fail-soft: rgba(239, 68, 68, 0.14);
+  /* Active Canvas Selection / Wireframe Flow */
+  --tarsila-stage-flow: #00a6e2;
+  --tarsila-stage-flow-soft: rgba(0, 166, 226, 0.14);
+  /* Pin-to-Prompt / Creative Spark / AuronForge Gold */
+  --tarsila-spark-gold: #ffc400;
+  --tarsila-spark-gold-soft: rgba(255, 196, 0, 0.16);
+
+  /* ------------------------------------------------------------------------
+     4. Typography
+     ------------------------------------------------------------------------ */
+  --tarsila-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --tarsila-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --tarsila-tracking-display: -0.045em;
+  --tarsila-tracking-heading: -0.03em;
+  --tarsila-tracking-eyebrow: 0.08em;
+
+  /* ------------------------------------------------------------------------
+     5. Radii & Blueprint Grid
+     ------------------------------------------------------------------------ */
+  --tarsila-radius-sm: 6px;
+  --tarsila-radius-md: 10px;
+  --tarsila-radius-lg: 14px;
+  --tarsila-radius-pill: 9999px;
+  --tarsila-grid-size: 44px;
+
+  /* ------------------------------------------------------------------------
+     6. Semantic Theme Defaults — LIGHT MODE (Docs / Light Preview)
+     ------------------------------------------------------------------------ */
+  --tarsila-bg: var(--tarsila-neutral-50);
+  --tarsila-surface: var(--tarsila-neutral-0);
+  --tarsila-surface-elevated: var(--tarsila-neutral-100);
+  --tarsila-text: var(--tarsila-neutral-950);
+  --tarsila-text-secondary: var(--tarsila-neutral-600);
+  --tarsila-text-muted: var(--tarsila-neutral-500);
+  --tarsila-border: var(--tarsila-neutral-200);
+  --tarsila-border-strong: #c2cbd6;
+  --tarsila-accent: var(--tarsila-cyan-700);
+  --tarsila-accent-hover: var(--tarsila-cyan-800);
+  --tarsila-accent-soft: var(--tarsila-cyan-50);
+  --tarsila-focus-ring: rgba(0, 107, 149, 0.35);
+}
+
+/* ==========================================================================
+   DARK MODE (Primary Workspace — Web App Studio & CLI/TUI)
+   ========================================================================== */
+[data-theme="dark"],
+.dark {
+  --tarsila-bg: var(--tarsila-neutral-950);
+  --tarsila-surface: var(--tarsila-neutral-900);
+  --tarsila-surface-elevated: var(--tarsila-neutral-800);
+  --tarsila-text: var(--tarsila-neutral-50);
+  --tarsila-text-secondary: #b8c2ce;
+  --tarsila-text-muted: var(--tarsila-neutral-400);
+  --tarsila-border: var(--tarsila-neutral-700);
+  --tarsila-border-strong: var(--tarsila-neutral-500);
+  --tarsila-accent: var(--tarsila-cyan-300);
+  --tarsila-accent-hover: var(--tarsila-cyan-500);
+  --tarsila-accent-soft: rgba(0, 166, 226, 0.14);
+  --tarsila-focus-ring: rgba(113, 209, 246, 0.4);
+}

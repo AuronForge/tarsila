@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tarsila": {
+      "command": "python",
+      "args": ["-m", "tarsila_mcp.server"],
+      "env": {
+        "PYTHONPATH": "C:\\Users\\dudu_\\.gemini\\antigravity\\scratch\\tarsila\\services\\mcp-server\\src;C:\\Users\\dudu_\\.gemini\\antigravity\\scratch\\tarsila\\services\\rag-service\\src",
+        "TARSILA_API_URL": "http://127.0.0.1:4307",
+        "TARSILA_RAG_DB": "C:\\Users\\dudu_\\.gemini\\antigravity\\scratch\\tarsila\\.tarsila-hub\\tarsila_rag.db"
+      }
+    }
+  }
+}

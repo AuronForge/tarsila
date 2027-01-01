@@ -1,0 +1,6 @@
+[project]
+name = "tarsila-mcp-server"
+version = "0.1.0"
+description = "Tarsila by AuronForge — Python MCP Server for IDEs and AuronForge Hub Agents"
+requires-python = ">=3.11"
+dependencies = []

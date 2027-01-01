@@ -1,0 +1,50 @@
+/* ==========================================================================
+   TARSILA by AuronForge — Tailwind CSS v4 Theme Extension
+   Import after `@import "tailwindcss";` and `@import "./tarsila-tokens.css";`
+   ========================================================================== */
+
+@theme {
+  /* Fonts */
+  --font-sans: var(--tarsila-font-sans);
+  --font-mono: var(--tarsila-font-mono);
+
+  /* AuronForge Parent & Tarsila Core Colors */
+  --color-ink: #101419;
+  --color-paper: #f5f6f8;
+  --color-forge-gold: #ffc400;
+  --color-forge-gold-hover: #ffda59;
+  --color-forge-gold-deep: #9a7000;
+
+  --color-petrol-950: #082a3a;
+  --color-petrol-900: #0b3a50;
+  --color-petrol-800: #0f4c68;
+  --color-petrol-700: #006b95;
+
+  --color-tarsila-50: #eaf8ff;
+  --color-tarsila-200: #a9e4ff;
+  --color-tarsila-300: #71d1f6;
+  --color-tarsila-500: #00a6e2;
+
+  /* Semantic Surface & Text Colors (theme-aware) */
+  --color-bg: var(--tarsila-bg);
+  --color-surface: var(--tarsila-surface);
+  --color-surface-elevated: var(--tarsila-surface-elevated);
+  --color-foreground: var(--tarsila-text);
+  --color-foreground-secondary: var(--tarsila-text-secondary);
+  --color-foreground-muted: var(--tarsila-text-muted);
+  --color-line: var(--tarsila-border);
+  --color-accent: var(--tarsila-accent);
+  --color-accent-soft: var(--tarsila-accent-soft);
+
+  /* Prototyping, Critique & Pin Semantics */
+  --color-critique-pass: #10b981;
+  --color-critique-warn: #f59e0b;
+  --color-critique-fail: #ef4444;
+  --color-pin-active: #ffc400;
+  --color-stage-active: #00a6e2;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}

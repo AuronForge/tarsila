@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Tarsila Atelier Nib Mark (Light)">
+  <!-- Outer Architectural Wings (Petrol 900 & Action Blue) -->
+  <path d="M 64 10 L 18 64 L 32 76 L 64 38 Z" fill="#006B95" />
+  <path d="M 64 10 L 110 64 L 96 76 L 64 38 Z" fill="#0B3A50" />
+  <!-- Inner Vector Pen Nib with True Transparent Split (Dual-Facet Cyan) -->
+  <path d="M 62 24 L 36 66 L 48 96 L 64 96 L 64 60 L 62 60 Z" fill="#71D1F6" />
+  <path d="M 66 24 L 92 66 L 80 96 L 64 96 L 64 60 L 66 60 Z" fill="#00A6E2" />
+  <!-- Central Creative Core Diamond (AuronForge Gold) -->
+  <path d="M 64 53 L 77 66 L 64 79 L 51 66 Z" fill="#FFC400" />
+  <!-- Pedestal / Artboard Base (Action Blue & Petrol 900) -->
+  <path d="M 42 102 L 64 102 L 64 114 L 46 114 Z" fill="#006B95" />
+  <path d="M 64 102 L 86 102 L 82 114 L 64 114 Z" fill="#0B3A50" />
+</svg>

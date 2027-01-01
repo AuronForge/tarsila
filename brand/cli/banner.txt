@@ -1,0 +1,4 @@
+   ╱▲╲     TARSILA  v0.1.0  │  wireframe
+  ╱ ◆ ╲    by AuronForge · Onde ideias ganham forma.
+  ╰───╯    mode: local  │  engine: figcraft-cli mcp
+────────────────────────────────────────────────────────────────
