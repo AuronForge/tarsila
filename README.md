@@ -13,6 +13,7 @@
 
 | Documento | Conteúdo |
 | :--- | :--- |
+| **[Rodar Localmente (Quickstart)](./docs/LOCAL_DEV.md)** | Passo a passo rápido para subir Web (`:4307`), CLI/TUI, LLM, Heimdall, MCP e testes |
 | **[Guia de Instalação](./docs/INSTALLATION.md)** | Pré-requisitos, `figcraft-cli`, chaves de LLM, Heimdall/Zitadel e configuração MCP em IDEs |
 | **[Guia de Uso](./docs/USAGE.md)** | Fluxo progressivo, comandos CLI/TUI, Web App Studio (*Pin-to-Prompt*, *DS*, *Critique*, *Handoff*) e MCP |
 | **[Dúvidas Frequentes (FAQ)](./docs/FAQ.md)** | Modo offline, `.figcraft` vs. `.fig`, rollback não-destrutivo, Heimdall e integração com Ultron/Minerva |

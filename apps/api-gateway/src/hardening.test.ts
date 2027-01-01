@@ -183,7 +183,8 @@ test("Heimdall Auth, Multi-Tenant Isolation, OAuth 2.1 Discovery, Prometheus Met
     const docsRes = await fetch(`${baseUrl}/api/docs`);
     assert.equal(docsRes.status, 200);
     const docsList = (await docsRes.json()) as { docs: Array<{ id: string }> };
-    assert.equal(docsList.docs.length, 8);
+    assert.equal(docsList.docs.length, 9);
+    assert.ok(docsList.docs.some((d) => d.id === "local-dev"));
     assert.ok(docsList.docs.some((d) => d.id === "troubleshooting"));
 
     const faqRes = await fetch(`${baseUrl}/api/docs/faq`);

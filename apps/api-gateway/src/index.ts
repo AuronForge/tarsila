@@ -42,6 +42,7 @@ interface DocCatalogItem {
 
 const DOCS_CATALOG: DocCatalogItem[] = [
   { id: "overview", title: "Visão Geral (README)", category: "Início", relPath: "README.md" },
+  { id: "local-dev", title: "Rodar Localmente (Quickstart)", category: "Início", relPath: "docs/LOCAL_DEV.md" },
   { id: "installation", title: "Instalação & Setup", category: "Guias", relPath: "docs/INSTALLATION.md" },
   { id: "usage", title: "Guia de Uso (3 Canais)", category: "Guias", relPath: "docs/USAGE.md" },
   { id: "faq", title: "Dúvidas Frequentes (FAQ)", category: "Suporte", relPath: "docs/FAQ.md" },
